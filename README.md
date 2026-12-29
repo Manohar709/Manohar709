@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Manohar Krishna 👋
 
-<!--
-**Manohar709/Manohar709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student at NIT Kurukshetra.
 
-Here are some ideas to get you started:
+Interested in **Artificial Intelligence, Machine Learning, RAG Systems, Backend Engineering, and Building AI Products.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Areas of Interest
+- Artificial Intelligence & Generative AI
+- Information Retrieval and RAG
+- Machine Learning
+- Backend Engineering and System Design
+
+## 📝 Technical Articles
+
+I share my learnings, experiments, and technical insights.
+
+### Artificial Intelligence & RAG
+
+- [Building an AI-Powered Gmail Assistant Using RAG](https://medium.com/@manoharkrishna06112004/building-an-ai-powered-gmail-assistant-using-rag-74175679eb62)
+
+### Machine Learning
+- More articles coming soon!
+
+## 🛠️ Tech Stack
+Python | C++ | SQL | FastAPI | PostgreSQL | Scikit-learn | LangChain | Git
+
+## 🔗 Connect With Me
+- [Medium](https://medium.com/@manoharkrishna06112004)
+- [GitHub](https://github.com/Manohar709)
