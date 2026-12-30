@@ -17,6 +17,7 @@ I share my learnings, experiments, and technical insights.
 ### Artificial Intelligence & RAG
 
 - [Building an AI-Powered Gmail Assistant Using RAG](https://medium.com/@manoharkrishna06112004/building-an-ai-powered-gmail-assistant-using-rag-74175679eb62)
+- [How Can an AI Find the Right Email? – RAG Basics](https://medium.com/@manoharkrishna06112004/how-can-an-ai-find-the-right-email-rag-basics-534911db267f)
 
 ### Machine Learning
 - More articles coming soon!
